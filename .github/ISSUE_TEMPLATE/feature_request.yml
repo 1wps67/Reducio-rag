@@ -1,0 +1,19 @@
+name: "✨ 功能建议 (Feature Request)"
+description: "提议新增文档格式支持、检索优化或工作台体验改进"
+title: "[Feat] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: "你遇到的实际痛点或使用场景"
+      placeholder: "例如：处理带多层嵌套书签的技术手册 PDF 时，希望能..."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "期望的解决方案或交互形态"
+      placeholder: "简述你希望系统如何工作（请留意本项目坚持零外部重服务与纯 CPU 可运行的设计原则）"
+    validations:
+      required: true

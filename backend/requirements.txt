@@ -1,0 +1,21 @@
+mineru==4.2.3
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+openai>=1.70
+python-docx>=1.1
+python-pptx>=1.0
+openpyxl>=3.1
+pandas>=2.0
+beautifulsoup4>=4.12
+lxml>=5.0
+pypdf>=5.0
+pypdfium2>=4.30
+numpy>=2.0
+jieba>=0.42
+onnxruntime-directml>=1.24.4,<2 ; sys_platform == "win32" and (platform_machine == "AMD64" or platform_machine == "amd64" or platform_machine == "x86_64")
+onnxruntime>=1.24.4,<2 ; sys_platform != "win32" or (platform_machine != "AMD64" and platform_machine != "amd64" and platform_machine != "x86_64")
+tokenizers>=0.20
+huggingface-hub>=0.25
+markdown-it-py>=3.0
+PyYAML>=6.0

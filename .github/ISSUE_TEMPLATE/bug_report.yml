@@ -1,0 +1,47 @@
+name: "🐛 Bug 反馈 (Bug Report)"
+description: "报告文档解析遗漏、启动异常、检索错误或跨平台兼容问题"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈问题！请勿在公开 Issue 中上传包含商业机密、个人隐私或真实 API Key 的文件与日志。
+  - type: dropdown
+    id: os
+    attributes:
+      label: "操作系统与架构"
+      options:
+        - "macOS 14+ (Apple Silicon arm64)"
+        - "Linux x86_64 (Ubuntu / Debian / Rocky 等)"
+        - "Linux aarch64 (ARM64)"
+        - "Windows 10 / 11 (x64)"
+        - "其他（请在下方补充）"
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: "问题发生的环节"
+      options:
+        - "安装与启动脚本 (start.sh / start.ps1)"
+        - "文档解析与完整度门控 (PDF / Office / HTML / MD / CSV)"
+        - "五栏对照看板与原文件预览"
+        - "索引构建与混合检索 (BM25F / BGE-M3 / 重排)"
+        - "Agent 协同 (MCP Server / SKILL.md)"
+        - "前端界面交互"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "问题描述与复现步骤"
+      placeholder: "1. 导入了什么格式/结构特征的文件（或执行了什么操作）\n2. 预期结果是什么\n3. 实际看到的现象是什么"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: "环境自检与报错日志"
+      description: "请粘贴 ./start.sh --check（或 .\\start.ps1 -Check）输出及终端异常堆栈"
+      render: shell

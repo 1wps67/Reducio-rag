@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "🔒 私密报告安全漏洞 (Security Vulnerability)"
+    url: "mailto:liwanpeng1997@foxmail.com?subject=%5BSECURITY%5D%20Reducio-rag%3A%20"
+    about: "请勿在公开 Issue 中披露安全漏洞，点击通过邮件私下联系维护者（详见 SECURITY.md）。"

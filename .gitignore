@@ -1,0 +1,22 @@
+# 本地运行生成的知识库数据与密钥配置（绝不入库）
+kb/
+
+# Python 运行环境与字节码缓存
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 前端依赖与本地临时构建缓存
+frontend/node_modules/
+node_modules/
+*.tsbuildinfo
+
+# 系统与编辑器本地文件
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
